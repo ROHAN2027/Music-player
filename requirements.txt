@@ -1,0 +1,7 @@
+yt-dlp>=2023.10.13
+python-vlc>=3.0.0
+rapidfuzz>=3.5.2
+prompt_toolkit>=3.0.43
+sqlite-utils>=3.35.2
+colorama>=0.4.6
+keyboard>=0.13.5
